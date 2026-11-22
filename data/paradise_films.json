@@ -1,25 +1,19 @@
 [
   {
-    "title": "La bola negra",
-    "showtime": "Today, Nov 21, 2:00 pm",
-    "link": "https://paradiseonbloor.com/movies/la-bola-negra/",
-    "source": "Paradise Theatre"
-  },
-  {
     "title": "The Big Boss",
-    "showtime": "Sun, Nov 22, 2:00 pm",
+    "showtime": "Today, Nov 22, 2:00 pm",
     "link": "https://paradiseonbloor.com/movies/the-big-boss/",
     "source": "Paradise Theatre"
   },
   {
     "title": "A. Rimbaud",
-    "showtime": "Sun, Nov 22, 5:00 pm",
+    "showtime": "Today, Nov 22, 5:00 pm",
     "link": "https://paradiseonbloor.com/movies/a-rimbaud/",
     "source": "Paradise Theatre"
   },
   {
     "title": "The Vanishing",
-    "showtime": "Sun, Nov 22, 9:00 pm",
+    "showtime": "Today, Nov 22, 9:00 pm",
     "link": "https://paradiseonbloor.com/movies/the-vanishing/",
     "source": "Paradise Theatre"
   },
