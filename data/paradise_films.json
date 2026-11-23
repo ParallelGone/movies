@@ -1,25 +1,7 @@
 [
   {
-    "title": "The Big Boss",
-    "showtime": "Today, Nov 22, 2:00 pm",
-    "link": "https://paradiseonbloor.com/movies/the-big-boss/",
-    "source": "Paradise Theatre"
-  },
-  {
-    "title": "A. Rimbaud",
-    "showtime": "Today, Nov 22, 5:00 pm",
-    "link": "https://paradiseonbloor.com/movies/a-rimbaud/",
-    "source": "Paradise Theatre"
-  },
-  {
-    "title": "The Vanishing",
-    "showtime": "Today, Nov 22, 9:00 pm",
-    "link": "https://paradiseonbloor.com/movies/the-vanishing/",
-    "source": "Paradise Theatre"
-  },
-  {
     "title": "M. Butterfly",
-    "showtime": "Mon, Nov 23, 7:30 pm",
+    "showtime": "Today, Nov 23, 7:30 pm",
     "link": "https://paradiseonbloor.com/movies/m-butterfly/",
     "source": "Paradise Theatre"
   },
@@ -99,6 +81,12 @@
     "title": "Double Feature: Notorious + To Catch a Thief",
     "showtime": "Sun, Nov 29, 1:00 pm",
     "link": "https://paradiseonbloor.com/programs/double-feature-notorious-to-catch-a-thief/",
+    "source": "Paradise Theatre"
+  },
+  {
+    "title": "A. Rimbaud",
+    "showtime": "Sun, Nov 29, 5:15 pm",
+    "link": "https://paradiseonbloor.com/movies/a-rimbaud/",
     "source": "Paradise Theatre"
   },
   {
