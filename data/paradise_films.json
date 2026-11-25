@@ -1,25 +1,13 @@
 [
   {
-    "title": "Primetime",
-    "showtime": "Today, Nov 24, 6:15 pm",
-    "link": "https://paradiseonbloor.com/movies/primetime/",
-    "source": "Paradise Theatre"
-  },
-  {
-    "title": "Gone Girl",
-    "showtime": "Today, Nov 24, 9:00 pm",
-    "link": "https://paradiseonbloor.com/movies/gone-girl/",
-    "source": "Paradise Theatre"
-  },
-  {
     "title": "Zi: Toronto Premiere!",
-    "showtime": "Wed, Nov 25, 6:00 pm",
+    "showtime": "Today, Nov 25, 6:00 pm",
     "link": "https://paradiseonbloor.com/movies/zi-toronto-premiere/",
     "source": "Paradise Theatre"
   },
   {
     "title": "The Last Waltz: 50th Anniversary!",
-    "showtime": "Wed, Nov 25, 8:30 pm",
+    "showtime": "Today, Nov 25, 8:30 pm",
     "link": "https://paradiseonbloor.com/movies/the-last-waltz-50th-anniversary/",
     "source": "Paradise Theatre"
   },
@@ -165,6 +153,12 @@
     "title": "Angels in America — Part 2: Perestroika",
     "showtime": "Wed, Dec 16, 7:00 pm\nSOLD OUT",
     "link": "https://paradiseonbloor.com/movies/angels-in-america-part-2-perestroika/",
+    "source": "Paradise Theatre"
+  },
+  {
+    "title": "Yi Yi",
+    "showtime": "Fri, Dec 18, 8:30 pm",
+    "link": "https://paradiseonbloor.com/movies/yi-yi-2/",
     "source": "Paradise Theatre"
   },
   {

@@ -1,47 +1,5 @@
 [
   {
-    "title": "AKIRA - Katsuhiro Ôtomo",
-    "showtime": "Tuesday, November 24, 6:30PM",
-    "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNDYzVDE=",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
-    "title": "Club Kid - Jordan Firstman",
-    "showtime": "Tuesday, November 24, 6:45PM",
-    "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNDY0VDM=",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
-    "title": "Fatherland - Pawel Pawlikowski",
-    "showtime": "Tuesday, November 24, 7:15PM",
-    "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNDcxVDU=",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
-    "title": "Frames of Reference: Animation Form & Culture",
-    "showtime": "Tuesday, November 24, 12:00PM (Free)",
-    "link": "https://tiff.net/events/frames-of-reference-exhibit",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
-    "title": "La Bola Negra - Javier Ambrossi, Javier Calvo",
-    "showtime": "Tuesday, November 24, 7:30PM",
-    "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNDczVDQ=",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
-    "title": "Minotaur - Andrey Zvyagintsev",
-    "showtime": "Tuesday, November 24, 8:40PM",
-    "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNDg0VDI=",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
-    "title": "Paper Tiger - James Gray",
-    "showtime": "Tuesday, November 24, 6:00PM",
-    "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNDYwVDI=",
-    "source": "TIFF Bell Lightbox"
-  },
-  {
     "title": "Boxcutter with Vibe Arts",
     "showtime": "Wednesday, November 25, 6:00PM",
     "link": "https://am.ticketmaster.com/tiff/ism/Nk4yNTYwVDM=",
@@ -708,7 +666,7 @@
     "source": "TIFF Bell Lightbox"
   },
   {
-    "title": "Secret Movie Club",
+    "title": "Secret Movie Club - Landing Page",
     "showtime": "Tuesday, December 15, 7:00PM",
     "link": "https://am.ticketmaster.com/tiff/ism/NkQxNTcwVDE=",
     "source": "TIFF Bell Lightbox"
@@ -1032,7 +990,7 @@
     "source": "TIFF Bell Lightbox"
   },
   {
-    "title": "Secret Movie Club",
+    "title": "Secret Movie Club - Landing Page",
     "showtime": "Tuesday, February 9, 7:00PM",
     "link": "https://am.ticketmaster.com/tiff/buy/ism/N0YwOTcwVDE=",
     "source": "TIFF Bell Lightbox"
@@ -1088,6 +1046,12 @@
   {
     "title": "Frames of Reference: Animation Form & Culture",
     "showtime": "Saturday, February 20, 12:00PM (Free)",
+    "link": "https://tiff.net/events/frames-of-reference-exhibit",
+    "source": "TIFF Bell Lightbox"
+  },
+  {
+    "title": "Frames of Reference: Animation Form & Culture",
+    "showtime": "Tuesday, February 23, 12:00PM (Free)",
     "link": "https://tiff.net/events/frames-of-reference-exhibit",
     "source": "TIFF Bell Lightbox"
   }
