@@ -1,12 +1,6 @@
 [
   {
     "title": "Fatherland",
-    "showtime": "Wednesday, November 25, 3:00 pm",
-    "link": "https://www.imdb.com/title/tt37304295/",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Fatherland",
     "showtime": "Thursday, November 26, 3:00 pm",
     "link": "https://www.imdb.com/title/tt37304295/",
     "source": "Kingsway Theatre"
@@ -85,7 +79,7 @@
   },
   {
     "title": "Fatherland",
-    "showtime": "Wednesday, November 25, 7:00 pm",
+    "showtime": "Wednesday, December 9, 3:00 pm",
     "link": "https://www.imdb.com/title/tt37304295/",
     "source": "Kingsway Theatre"
   },
@@ -168,9 +162,9 @@
     "source": "Kingsway Theatre"
   },
   {
-    "title": "Breathless",
-    "showtime": "Wednesday, November 25, 3:00 pm",
-    "link": "https://www.imdb.com/title/tt0053472/?ref_=fn_t_1",
+    "title": "Fatherland",
+    "showtime": "Wednesday, December 9, 7:00 pm",
+    "link": "https://www.imdb.com/title/tt37304295/",
     "source": "Kingsway Theatre"
   },
   {
@@ -253,7 +247,7 @@
   },
   {
     "title": "Breathless",
-    "showtime": "Wednesday, November 25, 7:00 pm",
+    "showtime": "Wednesday, December 9, 3:00 pm",
     "link": "https://www.imdb.com/title/tt0053472/?ref_=fn_t_1",
     "source": "Kingsway Theatre"
   },
@@ -336,9 +330,9 @@
     "source": "Kingsway Theatre"
   },
   {
-    "title": "Nights of Cabiria",
-    "showtime": "Wednesday, November 25, 3:00 pm",
-    "link": "https://www.imdb.com/title/tt0050783/?ref_=fn_t_1",
+    "title": "Breathless",
+    "showtime": "Wednesday, December 9, 7:00 pm",
+    "link": "https://www.imdb.com/title/tt0053472/?ref_=fn_t_1",
     "source": "Kingsway Theatre"
   },
   {
@@ -421,7 +415,7 @@
   },
   {
     "title": "Nights of Cabiria",
-    "showtime": "Wednesday, November 25, 7:00 pm",
+    "showtime": "Wednesday, December 9, 3:00 pm",
     "link": "https://www.imdb.com/title/tt0050783/?ref_=fn_t_1",
     "source": "Kingsway Theatre"
   },
@@ -504,75 +498,9 @@
     "source": "Kingsway Theatre"
   },
   {
-    "title": "Blue Velvet",
-    "showtime": "Saturday, November 28, 8:45 pm",
-    "link": "https://www.imdb.com/title/tt0090756/?ref_=fn_t_1",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Blue Velvet",
-    "showtime": "Sunday, November 29, 8:45 pm",
-    "link": "https://www.imdb.com/title/tt0090756/?ref_=fn_t_1",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Blue Velvet",
-    "showtime": "Saturday, December 5, 8:45 pm",
-    "link": "https://www.imdb.com/title/tt0090756/?ref_=fn_t_1",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Blue Velvet",
-    "showtime": "Sunday, December 6, 8:45 pm",
-    "link": "https://www.imdb.com/title/tt0090756/?ref_=fn_t_1",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Cinema Paradiso",
-    "showtime": "Wednesday, November 25, 8:45 pm",
-    "link": "https://www.youtube.com/watch?v=aC5wnPhTaCk&list=RD5WXEML1hPeI&index=5",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Cinema Paradiso",
-    "showtime": "Saturday, November 28, 8:45 pm",
-    "link": "https://www.youtube.com/watch?v=aC5wnPhTaCk&list=RD5WXEML1hPeI&index=5",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Cinema Paradiso",
-    "showtime": "Monday, November 30, 8:45 pm",
-    "link": "https://www.youtube.com/watch?v=aC5wnPhTaCk&list=RD5WXEML1hPeI&index=5",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Cinema Paradiso",
-    "showtime": "Wednesday, December 2, 8:45 pm",
-    "link": "https://www.youtube.com/watch?v=aC5wnPhTaCk&list=RD5WXEML1hPeI&index=5",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Cinema Paradiso",
-    "showtime": "Saturday, December 5, 8:45 pm",
-    "link": "https://www.youtube.com/watch?v=aC5wnPhTaCk&list=RD5WXEML1hPeI&index=5",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "Cinema Paradiso",
-    "showtime": "Monday, December 7, 8:45 pm",
-    "link": "https://www.youtube.com/watch?v=aC5wnPhTaCk&list=RD5WXEML1hPeI&index=5",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "The Last Unicorn",
-    "showtime": "Wednesday, November 25, 8:45 pm",
-    "link": "https://www.imdb.com/title/tt0084237/?ref_=fn_t_1",
-    "source": "Kingsway Theatre"
-  },
-  {
-    "title": "The Last Unicorn",
-    "showtime": "Wednesday, December 2, 8:45 pm",
-    "link": "https://www.imdb.com/title/tt0084237/?ref_=fn_t_1",
+    "title": "Nights of Cabiria",
+    "showtime": "Wednesday, December 9, 7:00 pm",
+    "link": "https://www.imdb.com/title/tt0050783/?ref_=fn_t_1",
     "source": "Kingsway Theatre"
   },
   {

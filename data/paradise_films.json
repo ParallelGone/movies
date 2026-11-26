@@ -1,25 +1,13 @@
 [
   {
-    "title": "Zi: Toronto Premiere!",
-    "showtime": "Today, Nov 25, 6:00 pm",
-    "link": "https://paradiseonbloor.com/movies/zi-toronto-premiere/",
-    "source": "Paradise Theatre"
-  },
-  {
-    "title": "The Last Waltz: 50th Anniversary!",
-    "showtime": "Today, Nov 25, 8:30 pm",
-    "link": "https://paradiseonbloor.com/movies/the-last-waltz-50th-anniversary/",
-    "source": "Paradise Theatre"
-  },
-  {
     "title": "Bleeding Edge Fest: Castration Movie Chapter iii.ii Junior Ghosts—Premorphic Drift; a fragmentary passage + ee",
-    "showtime": "Thu, Nov 26, 6:00 pm",
+    "showtime": "Today, Nov 26, 6:00 pm",
     "link": "https://paradiseonbloor.com/movies/bleeding-edge-fest-castration-movie-chapter-iii-ii-junior-ghosts-premorphic-drift-a-fragmentary-passage/",
     "source": "Paradise Theatre"
   },
   {
     "title": "Bleeding Edge Fest: Crocodile Dose + Ends Meat",
-    "showtime": "Thu, Nov 26, 9:30 pm",
+    "showtime": "Today, Nov 26, 9:30 pm",
     "link": "https://paradiseonbloor.com/movies/bleeding-edge-fest-crocodile-dose/",
     "source": "Paradise Theatre"
   },
@@ -78,9 +66,21 @@
     "source": "Paradise Theatre"
   },
   {
+    "title": "Zi: Toronto Premiere!",
+    "showtime": "Mon, Nov 30, 6:00 pm",
+    "link": "https://paradiseonbloor.com/movies/zi-toronto-premiere/",
+    "source": "Paradise Theatre"
+  },
+  {
     "title": "L’Avventura",
     "showtime": "Mon, Nov 30, 8:30 pm",
     "link": "https://paradiseonbloor.com/movies/lavventura/",
+    "source": "Paradise Theatre"
+  },
+  {
+    "title": "Bitter Christmas",
+    "showtime": "Tue, Dec 1, 8:30 pm",
+    "link": "https://paradiseonbloor.com/movies/bitter-christmas/",
     "source": "Paradise Theatre"
   },
   {
@@ -147,6 +147,18 @@
     "title": "Invisible Adversaries",
     "showtime": "Sun, Dec 13, 6:00 pm",
     "link": "https://paradiseonbloor.com/movies/invisible-adversaries/",
+    "source": "Paradise Theatre"
+  },
+  {
+    "title": "Coward: Advanced Screening!",
+    "showtime": "Mon, Dec 14, 8:30 pm",
+    "link": "https://paradiseonbloor.com/movies/coward-advanced-screening/",
+    "source": "Paradise Theatre"
+  },
+  {
+    "title": "Untucked Shorts",
+    "showtime": "Tue, Dec 15, 8:30 pm",
+    "link": "https://paradiseonbloor.com/programs/untucked-shorts/",
     "source": "Paradise Theatre"
   },
   {
